@@ -1,12 +1,12 @@
-:root {
+﻿:root {
   color-scheme: light;
   --ink: #1b1b1b;
   --muted: #565656;
   --paper: #ffffff;
   --soft: #f4f1ea;
   --line: #d8d2c5;
-  --accent: #6b3f1d;
-  --accent-dark: #4b2b13;
+  --accent: #8f3f22;
+  --accent-dark: #6f2f19;
   --focus: #1a5fb4;
   --radius: 12px;
   --wrap: 72rem;
